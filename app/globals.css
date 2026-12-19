@@ -1,0 +1,124 @@
+@import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
+@import "@fontsource-variable/source-serif-4/opsz.css";
+
+/* 색은 자홍 한 가지 색상(hue 336)의 채도·밝기만 바꿔 쓴다. */
+:root {
+  --hue: 336;
+  --accent: hsl(var(--hue) 72% 32%);
+  --accent-deep: hsl(var(--hue) 76% 20%);
+  --ink: hsl(var(--hue) 30% 10%);
+  --body: hsl(var(--hue) 12% 24%);
+  --muted: hsl(var(--hue) 8% 42%);
+  --rule: hsl(var(--hue) 22% 90%);
+  --tint: hsl(var(--hue) 45% 97%);
+  --paper: #fff;
+
+  /* 본문과 한글은 Pretendard, 영문 제목과 연도 숫자는 Source Serif 4 */
+  --sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", sans-serif;
+  --serif: "Source Serif 4 Variable", "Pretendard Variable", Georgia, serif;
+
+  --page: 72rem;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --header-h: 4.25rem;
+  --label-col: 13rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--header-h) + 1rem);
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--body);
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.7;
+  letter-spacing: -0.02em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  -webkit-font-smoothing: antialiased;
+  /* 내용이 짧은 페이지에서도 푸터가 화면 아래에 붙도록 */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--accent-deep);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+::selection {
+  background: hsl(var(--hue) 60% 88%);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--page);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* 영문만 있는 덩어리는 한글보다 자간을 덜 좁힌다 */
+[lang="en"] {
+  letter-spacing: -0.005em;
+}
+
+/* 영문 제목과 숫자에 쓰는 세리프 */
+.display {
+  font-family: var(--serif);
+  font-optical-sizing: auto;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  font-variant-numeric: lining-nums;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

@@ -1,0 +1,93 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--paper);
+  border-bottom: 1px solid var(--rule);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: var(--header-h);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.brand:hover {
+  color: var(--ink);
+}
+
+.logo {
+  width: auto;
+  height: 1.625rem;
+  flex: none;
+}
+
+.name {
+  color: var(--accent);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+}
+
+.nav {
+  display: flex;
+  gap: clamp(1rem, 3vw, 2.25rem);
+  height: var(--header-h);
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  height: calc(100% + 1px);
+  color: var(--body);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+}
+
+.link:hover {
+  color: var(--accent);
+}
+
+.link[aria-current="page"] {
+  color: var(--accent);
+  font-weight: 600;
+  border-bottom-color: var(--accent);
+}
+
+/* 좁은 화면에서는 Home 링크를 숨긴다. 왼쪽의 로고와 연구실 이름이 홈으로 간다. */
+@media (max-width: 34rem) {
+  .home {
+    display: none;
+  }
+  .brand {
+    gap: 0.5rem;
+  }
+  .logo {
+    height: 1.125rem;
+  }
+  .name {
+    font-size: 0.9375rem;
+  }
+  .nav {
+    gap: 0.875rem;
+  }
+  .link {
+    font-size: 0.875rem;
+  }
+}

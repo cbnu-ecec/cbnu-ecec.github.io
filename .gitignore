@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+
+# 작업용 원본 자료 (개인 연락처가 들어 있어 저장소에 올리지 않음)
+mail.txt
+reference.md
+/hero.jpg
+
+# 교수님 확인용 작업 문서
+논문-확인-목록.md

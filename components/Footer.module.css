@@ -1,0 +1,35 @@
+.footer {
+  margin-top: clamp(2rem, 5vw, 3.5rem);
+  background: var(--accent-deep);
+  color: hsl(var(--hue) 40% 88%);
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  padding-block: 1.5rem;
+}
+
+.name {
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.footer a {
+  color: #fff;
+}
+
+.footer :focus-visible {
+  outline-color: #fff;
+}
+
+@media (max-width: 45rem) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}
