@@ -27,3 +27,12 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* 목록 맨 아래의 * 표시 설명 */
+.footnote {
+  padding-block: 1.5rem 0.5rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}

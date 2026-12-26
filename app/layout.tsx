@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     template: `%s | ${lab.nameKo}`,
   },
   description:
-    "충북대학교 아동복지학과 영유아교육보육연구실. 영유아의 애착, 놀이, 또래관계, 자기조절과 유아교육·보육 정책을 연구합니다. Early Childhood Education and Child Care Lab, Chungbuk National University.",
+    `${lab.affiliationKo} ${lab.nameKo}. 영유아의 애착, 놀이, 또래관계, 자기조절과 유아교육·보육 정책을 연구합니다. ${lab.nameEn}, Chungbuk National University.`,
   openGraph: {
     type: "website",
     locale: "ko_KR",

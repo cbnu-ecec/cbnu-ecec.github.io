@@ -24,6 +24,13 @@
   --label-col: 13rem;
 }
 
+/* 좁은 화면에서는 헤더가 두 줄이 된다 */
+@media (max-width: 40rem) {
+  :root {
+    --header-h: 5.5rem;
+  }
+}
+
 *,
 *::before,
 *::after {

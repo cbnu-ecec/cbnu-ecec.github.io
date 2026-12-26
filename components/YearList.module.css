@@ -1,22 +1,22 @@
-/* 논문·프로젝트 페이지 공통: 페이지 제목과 연도별 목록 */
+/* 하위 페이지 공통: 페이지 제목과 연도별 목록. 제목은 연도 숫자보다 조금만 크게 둔다. */
 .pageHead {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-end;
   justify-content: space-between;
   gap: 1.5rem 2rem;
-  padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(1.75rem, 3vw, 2.5rem);
+  padding-block: clamp(2.25rem, 5vw, 3.5rem) clamp(1.5rem, 3vw, 2.25rem);
 }
 
 .pageTitle {
   color: var(--ink);
-  font-size: clamp(2.5rem, 5.4vw, 3.75rem);
-  line-height: 1.08;
-  letter-spacing: -0.025em;
+  font-size: clamp(2.125rem, 3.6vw, 2.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
 }
 
 .count {
-  margin-top: 0.875rem;
+  margin-top: 0.625rem;
   color: var(--muted);
   font-size: 0.875rem;
 }

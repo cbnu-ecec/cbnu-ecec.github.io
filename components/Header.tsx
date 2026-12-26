@@ -9,7 +9,8 @@ import styles from "./Header.module.css";
 
 const links = [
   { href: "/", label: "Home" },
-  { href: "/publications/", label: "Publications" },
+  { href: "/about/", label: "About" },
+  { href: "/journal-articles/", label: "Journal Articles" },
   { href: "/projects/", label: "Projects" },
 ];
 
@@ -28,7 +29,7 @@ export default function Header() {
         <nav aria-label="주 메뉴">
           <ul className={styles.nav}>
             {links.map((link) => (
-              <li key={link.href} className={link.href === "/" ? styles.home : undefined}>
+              <li key={link.href}>
                 <Link
                   href={link.href}
                   className={styles.link}

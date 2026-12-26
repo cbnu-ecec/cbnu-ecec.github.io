@@ -32,7 +32,7 @@ export default function PublicationBrowser({ items }: { items: Publication[] }) 
       <div className={list.pageHead}>
         <div>
           <h1 className={`display ${list.pageTitle}`} lang="en">
-            Publications
+            Journal Articles
           </h1>
           <p className={list.count} aria-live="polite">
             {terms.length ? `검색 결과 ${matches.length}편` : `전체 ${items.length}편`}
