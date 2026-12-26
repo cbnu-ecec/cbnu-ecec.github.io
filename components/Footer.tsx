@@ -10,8 +10,9 @@ export default function Footer() {
           <p lang="en">{lab.nameEn}</p>
         </div>
         <div>
-          <p>{lab.affiliationKo}</p>
-          <p lang="en">{lab.affiliationEn}</p>
+          {lab.address.map((line) => (
+            <p key={line}>{line}</p>
+          ))}
         </div>
         <div>
           <p lang="en">Contact</p>

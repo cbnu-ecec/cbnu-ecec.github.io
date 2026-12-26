@@ -6,6 +6,8 @@ export const lab = {
   affiliationKo: "충북대학교 아동복지학과",
   affiliationEn: "Dept. of Child Welfare, Chungbuk National University",
   email: "binah2009@cbnu.ac.kr",
+  // 명함에 적힌 주소 그대로
+  address: ["(28644) 충청북도 청주시 서원구 충대로 1", "충북대학교 생활과학대학 N20-1동 107호"],
 };
 
 export const introKo = [
